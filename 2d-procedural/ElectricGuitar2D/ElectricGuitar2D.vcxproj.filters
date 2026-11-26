@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Guitar">
+      <UniqueIdentifier>{179fec7f-c2d5-40c2-b785-bfc355e3e888}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rendering">
+      <UniqueIdentifier>{e5468df1-8a66-4091-b09d-2624d46ac7b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{60f671d0-bb07-40d9-a7c0-f70eff57dd84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils">
+      <UniqueIdentifier>{adb4beec-f825-450b-860c-0599eb1ca474}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Audio">
+      <UniqueIdentifier>{71a6f5e2-c5c9-4137-90db-851ae221ab46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Strings">
+      <UniqueIdentifier>{f42eebcd-ce2a-4ebf-bac3-3d3c1d11e602}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Amplifier">
+      <UniqueIdentifier>{4c5041b7-4647-4557-98a9-19c3e300dd35}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Shaders\guitar.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\guitar.frag">
+      <Filter>Shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\Util.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\Geometry.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\Renderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Guitar\GuitarBody.cpp">
+      <Filter>Guitar</Filter>
+    </ClCompile>
+    <ClCompile Include="Guitar\GuitarHardware.cpp">
+      <Filter>Guitar</Filter>
+    </ClCompile>
+    <ClCompile Include="Guitar\Guitar.cpp">
+      <Filter>Guitar</Filter>
+    </ClCompile>
+    <ClCompile Include="Guitar\GuitarHeadstock.cpp">
+      <Filter>Guitar</Filter>
+    </ClCompile>
+    <ClCompile Include="Guitar\GuitarNeck.cpp">
+      <Filter>Guitar</Filter>
+    </ClCompile>
+    <ClCompile Include="Strings\GuitarStrings.cpp">
+      <Filter>Strings</Filter>
+    </ClCompile>
+    <ClCompile Include="Audio\GuitarAudio.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Amplifier\AmpPanel.cpp">
+      <Filter>Amplifier</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Utils\Util.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\Geometry.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\Renderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Guitar\GuitarBody.h">
+      <Filter>Guitar</Filter>
+    </ClInclude>
+    <ClInclude Include="Guitar\GuitarHardware.h">
+      <Filter>Guitar</Filter>
+    </ClInclude>
+    <ClInclude Include="Guitar\GuitarNeck.h">
+      <Filter>Guitar</Filter>
+    </ClInclude>
+    <ClInclude Include="Guitar\Guitar.h">
+      <Filter>Guitar</Filter>
+    </ClInclude>
+    <ClInclude Include="Guitar\GuitarHeadstock.h">
+      <Filter>Guitar</Filter>
+    </ClInclude>
+    <ClInclude Include="Strings\GuitarStrings.h">
+      <Filter>Strings</Filter>
+    </ClInclude>
+    <ClInclude Include="Guitar\GuitarLayout.h">
+      <Filter>Guitar</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio\GuitarAudio.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Amplifier\AmpPanel.h">
+      <Filter>Amplifier</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
