@@ -2,7 +2,6 @@
 
 An interactive electric guitar simulator inspired by the Les Paul, written in C++ and OpenGL. You can play chords and solo lines, strum the strings with the mouse, turn the volume and tone knobs, flip the pickup selector and shape the sound through a simulated amplifier. All of the sound is synthesized in real time.
 
-> 🎥 **Demo:** *(add a GIF or video here)*
 
 <!--
 Example, once you have recordings:
